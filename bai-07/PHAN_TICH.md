@@ -65,8 +65,8 @@
 Phiên bản Python, máy đo: Python 3.14
 | n | Giải pháp 1 (ms) | Giải pháp 2 (ms) |
 |---|---|---|
-| 2.000 | `18.56` | `6.27` |
-| 4.000 | `71.96` | `5.55` |
-| 8.000 | `302.71` | `5.61` |
+| 2000 | 9.44 | 3.20
+| 4000 | 24.00 | 2.30
+| 8000 | 82.16 | 2.34
 
 Lựa chọn và lý do: Chọn **Giải pháp 2 (`unique_v2`)** vì tận dụng miền mã `0..999999` cố định để kiểm tra trùng lặp trong O(1) mỗi lượt, đạt thời gian tuyến tính theo số lượt và xử lý `300.000` lượt chỉ khoảng `0.21` giây (nhanh hơn nhiều so với ngưỡng `1` giây và không bị phình thời gian theo bậc hai khi tăng số lượng người chơi như Giải pháp 1), đổi lại tốn khoảng `8 MB` cho mảng đánh dấu cố định — hoàn toàn chấp nhận được cho đợt cao điểm 12.12.
